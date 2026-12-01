@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розклад пар - КІ-21</title>
+    <link rel="icon" type="image/png" href="./pics/icon.png">
+    <link rel="apple-touch-icon" href="./pics/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <div class="button">
+        <button id="theme" class="theme-btn">
+        <img id="button" src="./pics/dark.png" alt="" class="dark">
+    </button>
+    </div>
+
+    <hr>
+
+    <div class="header">
+        Розклад пар
+    </div>
+    <div class="sub-header">
+        Група КІ-21
+    </div>
+
+    <main class="main-container">
+    <!-- табличка ?? -->
+    <section class="schedule-section">
+    <div class="lesson-row lesson-header">
+      <span>№</span>
+      <span>Пара</span>
+      <span>Час</span>
+      <span>Каб.</span>
+    </div>
+    <!-- пари -->
+        <div id="lessons-container" class="lessons-list">
+        </div>
+    </section>
+
+    <!-- інфо маленьке -->
+    <aside class="info-sidebar">
+        <p>Сьогоднішня дата: <strong id="current-date">--.--.----</strong></p>
+        <p>Номер тижня: <strong id="week-number">-</strong></p>
+    </aside>
+    </main>
+    <!--нижче цього не залазити-->
+    <script src="script.js"></script>
+</body>
+</html>
